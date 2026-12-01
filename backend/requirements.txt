@@ -1,0 +1,15 @@
+flask
+flask-cors
+flask-sqlalchemy
+flask-jwt-extended
+pymysql
+cryptography
+werkzeug
+pandas
+numpy
+scikit-learn
+joblib
+gunicorn
+psycopg2-binary
+psycopg[binary]
+Flask-Migrate
